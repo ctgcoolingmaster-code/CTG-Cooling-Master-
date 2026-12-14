@@ -1,0 +1,155 @@
+@media (max-width: 1300px) {}
+
+@media (max-width: 1120px) {}
+
+@media (max-width: 992px) {
+  .hero_area {
+    min-height: auto;
+  }
+
+  .custom_nav-container .navbar-nav {
+    padding-top: 15px;
+padding-left: 0;
+    align-items: center;
+  }
+
+  .user_option{
+    justify-content: center;
+    margin-top: 15px;
+  }
+  .custom_nav-container .navbar-nav .nav-item .nav-link {
+    padding: 5px 25px;
+    margin: 5px 0;
+  }
+
+  .slider_section .carousel-indicators {
+    margin-top: 45px;
+  }
+
+  .offer_section .box {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .offer_section .box .img-box {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .about_section .detail-box,
+  .book_section .form_container {
+    margin-bottom: 45px;
+  }
+
+  .about_section .row {
+    flex-direction: column-reverse;
+  }
+
+  .offer_section .box {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .offer_section .box .img-box {
+    margin-right: 15px;
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 576px) {}
+
+@media (max-width: 480px) {}
+
+@media (max-width: 430px) {
+  .offer_section .box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .offer_section .box .img-box {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 376px) {
+  .slider_section .detail-box h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1170px;
+  }
+}
+
+
+@media (min-width:576px) and (max-width:991px) {
+  .rent_solution_container .col-md-4.col-sm-6 {
+    float: left;
+    width: 50%;
+  }
+}
+
+/* CTG Cooling Master: desktop, tablet and mobile refinements */
+html { scroll-behavior: smooth; }
+img { max-width: 100%; height: auto; }
+body { overflow-x: hidden; }
+.navbar-brand { white-space: nowrap; }
+.food_section .filters_menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; padding-left: 0; }
+.food_section .filters_menu li { cursor: pointer; }
+.food_section .box { height: 100%; display: flex; flex-direction: column; }
+.food_section .box .detail-box { flex: 1; display: flex; flex-direction: column; }
+.food_section .box .detail-box .options { margin-top: auto; }
+.map_container { width: 100%; min-height: 350px; overflow: hidden; border-radius: 12px; }
+#googleMap, .map_container iframe { width: 100%; min-height: 350px; height: 100%; border: 0; }
+@media (max-width: 991.98px) {
+  .header_section .container, .header_section .container-fluid { padding-left: 15px; padding-right: 15px; }
+  .custom_nav-container .navbar-collapse { padding-bottom: 12px; }
+  .user_option { gap: 14px; }
+  .book_section .row { row-gap: 24px; }
+}
+@media (max-width: 767.98px) {
+  .layout_padding { padding-top: 55px; padding-bottom: 55px; }
+  .heading_container h2 { font-size: 2rem; }
+  .food_section .filters_menu { gap: 8px; }
+  .food_section .filters_menu li { padding: 7px 12px; font-size: 14px; }
+  .food_section .box { margin-bottom: 20px; }
+  .book_section .form_container { margin-bottom: 25px; }
+  .map_container, #googleMap, .map_container iframe { min-height: 280px; }
+  .footer_section { text-align: center; }
+  .footer_section .footer-col { margin-bottom: 25px; }
+}
+@media (max-width: 480px) {
+  .navbar-brand { font-size: 21px; }
+  .slider_section .detail-box h1 { font-size: 2.35rem; }
+  .btn1, .order_online { white-space: normal; }
+  .book_section .form_container input, .book_section .form_container select { font-size: 14px; }
+}
+
+
+/* Final responsive and interaction safeguards */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: hidden; }
+a, button { -webkit-tap-highlight-color: transparent; }
+.food_section .box .options a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; cursor: pointer; }
+.user_option a { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 40px; }
+.map_container iframe { display: block; width: 100%; }
+@media (max-width: 767.98px) {
+  .food_section .filters-content .row > [class*="col-"] { margin-bottom: 18px; }
+  .food_section .box { min-height: 100%; }
+  .food_section .box .img-box img { max-height: 220px; object-fit: contain; }
+  .book_section .form_container, .book_section .map_container { width: 100%; }
+  .book_section .btn_box button { width: 100%; min-height: 48px; }
+  .header_section .navbar-brand { max-width: calc(100% - 120px); overflow: hidden; text-overflow: ellipsis; }
+}
+@media (max-width: 420px) {
+  .navbar-brand { font-size: 18px; }
+  .food_section .box .detail-box h5 { font-size: 18px; }
+  .map_container, .map_container iframe { min-height: 250px; }
+}
